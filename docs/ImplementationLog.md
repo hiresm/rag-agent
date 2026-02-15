@@ -11,3 +11,4 @@
 - Added `data/scripts/import_data.py` to parse source JSON files and generate embedding-ready JSONL records.
 - Added `data/scripts/generate_embeddings_parquet.py` to call Azure OpenAI embeddings for JSONL records and store results in Parquet, with `.env` loading and batch processing support.
 - Updated Python dependencies with `openai` and `polars` for embedding generation and Parquet export.
+- Added `data/scripts/parquet_to_qdrant.py` to load embedding Parquet files and upload points to local Qdrant collections with batching and optional collection recreation.
